@@ -1,18 +1,56 @@
-# How-to-customize-the-individual-legend-item-based-on-condition-in-Blazor-chart? 
+# Customize Individual Legend Items Conditionally in Syncfusion Blazor Accumulation Chart
 
-This article explains how to customize the individual legend items based on condition in Blazor Chart Component.
+## Overview
 
-**Customizing legend items in Blazor chart**
+This sample demonstrates how to customize individual legend items in a Syncfusion [Blazor Charts](https://www.syncfusion.com/blazor-components/blazor-charts) accumulation chart based on runtime conditions. The implementation uses the [`OnLegendItemRender`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.AccumulationChartEvents.html#Syncfusion_Blazor_Charts_AccumulationChartEvents_OnLegendItemRender) event to intercept legend rendering and apply different colors and shapes to specific legend entries according to the associated browser category. This approach helps visually group related data points and improves legend readability by making important categories easier to identify. The sample uses browser usage statistics displayed in an accumulation chart and dynamically customizes each legend item before rendering.
 
-[Blazor Chart](https://www.syncfusion.com/blazor-components/blazor-charts) provides support for customizing legend items. You can customize the color, shape, and text of each legend item in the Blazor Chart Component.
+## Features
 
-This customization can be achieved by handling the [OnLegendItemRender](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.AccumulationChartEvents.html#Syncfusion_Blazor_Charts_AccumulationChartEvents_OnLegendItemRender) event, which triggers before each legend item is rendered. 
+- **Conditional legend customization** - Demonstrates how to customize individual legend items based on specific data conditions.
+- **Dynamic legend styling** - Applies custom colors, icons, or formatting to legend items according to business rules.
+- **Data-driven visual representation** - Enhances chart interpretation by visually distinguishing legend entries that meet defined criteria.
+- **Individual legend item control** - Configures legend appearance separately for each series or data point.
+- **Improved data identification** - Helps users quickly recognize important categories, thresholds, or highlighted data through customized legends.
+- **Advanced Chart personalization** - Demonstrates extending the default legend behavior to meet application-specific requirements.
+- **Enhanced user experience** - Makes chart legends more informative and meaningful by reflecting underlying data conditions.
+- **Flexible legend configuration** - Supports implementing custom logic for legend rendering and appearance.
+- **Syncfusion Chart integration** - Showcases legend customization capabilities available in the Syncfusion Blazor Chart component.
 
-An event handler is implemented to change the legend shape based on the X name, and this event handler is subscribed to the [OnLegendItemRender](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.AccumulationChartEvents.html#Syncfusion_Blazor_Charts_AccumulationChartEvents_OnLegendItemRender) event. 
+## Prerequisites
 
-The code example below demonstrates how to customize individual legends based on conditions in a Blazor chart: 
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-**Index.razor**
+## How to run the project
+
+**Visual Studio 2026**:
+
+* Checkout this project to a location in your disk.
+* Open the project (`LegendCustomization.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
+
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `LegendCustomization.csproj` file is located.
+* Restore the project dependencies:
+
+```bash
+dotnet restore
+```
+
+* Run the application:
+
+```bash
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
+
+## Code example
 
 ```cshtml
 
@@ -75,11 +113,11 @@ The following screenshot illustrates the output of the above code snippet.
 
 ![](/legend-customization.png) 
 
-**Conclusion**
+## Conclusion
 
-I hope you enjoyed learning how to customize legend items based on conditions in Blazor Chart Component.
+We hope you enjoyed learning how to customize legend items based on conditions in Blazor Chart Component.
 
-You can refer to our [Blazor Chart feature tour](https://www.syncfusion.com/blazor-components/blazor-charts) page to know about its other groundbreaking feature representations and [documentation](https://blazor.syncfusion.com/documentation/chart/getting-started), and how to quickly get started for configuration specifications. You can also explore our [Blazor Chart example](https://blazor.syncfusion.com/demos/chart/line?theme=bootstrap5) to understand how to create and manipulate data.
+You can refer to our [Blazor Chart feature tour](https://www.syncfusion.com/blazor-components/blazor-charts) page to know about its other groundbreaking feature representations and [documentation](https://help.syncfusion.com/chart-sdk/blazor/charts/getting-started), and how to quickly get started for configuration specifications. You can also explore our [Blazor Chart example](https://blazor.syncfusion.com/demos/chart/line?theme=fluent2) to understand how to create and manipulate data.
 
 For current customers, you can check out our components from the [License and Downloads](https://www.syncfusion.com/sales/teamlicense) page. If you are new to Syncfusion, you can try our 30-day [free trial](https://www.syncfusion.com/downloads/blazor) to check out our other controls.
 
